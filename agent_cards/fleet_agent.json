@@ -1,0 +1,50 @@
+{
+  "name": "Fleet Dispatch Agent",
+  "description": "Represents a small trucking fleet: reads loads, knows drivers' legal hours, and commits to plans only with dispatcher approval.",
+  "url": "https://fleet.example.com/a2a",
+  "provider": {
+    "organization": "Example Hauling Co."
+  },
+  "supportedInterfaces": [
+    {
+      "protocol": "A2A",
+      "url": "https://fleet.example.com/a2a"
+    }
+  ],
+  "skills": [
+    {
+      "id": "request_quote",
+      "name": "Request a job quote",
+      "description": "Send a structured job to an insurer agent."
+    },
+    {
+      "id": "choose_plan",
+      "name": "Choose a plan",
+      "description": "Pick the cheapest plan the fleet can actually run."
+    }
+  ],
+  "version": "0.1.0",
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": true
+  },
+  "securitySchemes": {
+    "oauth2": {
+      "type": "oauth2",
+      "description": "Partner credentials issued at onboarding"
+    }
+  },
+  "security": [
+    {
+      "oauth2": []
+    }
+  ]
+}

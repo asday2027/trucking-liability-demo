@@ -1,0 +1,61 @@
+{
+  "name": "Insurer Quoting Agent",
+  "description": "Prices liability coverage for one trucking job and returns a priced menu of plan changes. Prices come only from the insurer's pricing model.",
+  "url": "https://insurer.example.com/a2a",
+  "provider": {
+    "organization": "The Insurer (hypothetical regional commercial auto insurer)"
+  },
+  "supportedInterfaces": [
+    {
+      "protocol": "A2A",
+      "url": "https://insurer.example.com/a2a"
+    }
+  ],
+  "skills": [
+    {
+      "id": "quote_job",
+      "name": "Quote a job",
+      "description": "Price a job as offered and return up to three priced alternative plans.",
+      "inputModes": [
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
+      "id": "explain_price",
+      "name": "Explain a price",
+      "description": "Break a price into its risk factors (Shapley values)."
+    },
+    {
+      "id": "record_commitment",
+      "name": "Record a commitment",
+      "description": "Lock in the plan the fleet commits to; the quote expires after 15 minutes."
+    }
+  ],
+  "version": "0.1.0",
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": true
+  },
+  "securitySchemes": {
+    "oauth2": {
+      "type": "oauth2",
+      "description": "Partner credentials issued at onboarding"
+    }
+  },
+  "security": [
+    {
+      "oauth2": []
+    }
+  ]
+}

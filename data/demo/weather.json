@@ -1,0 +1,31 @@
+{
+  "route": "Dallas to Houston (I-45)",
+  "date": "2026-12-15",
+  "note": "About a 45% chance of rain overnight, clearing by 5 AM. Hourly probability of rain along the route.",
+  "hourly_rain": [
+    0.45,
+    0.45,
+    0.43,
+    0.41,
+    0.27,
+    0.15,
+    0.1,
+    0.08,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05
+  ]
+}

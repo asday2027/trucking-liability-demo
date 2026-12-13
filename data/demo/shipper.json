@@ -1,0 +1,6 @@
+{
+  "shipper": "Example Grocery Distribution (receiver in Houston)",
+  "current_appointment": "07:00",
+  "dock_window": ["06:00", "12:00"],
+  "notes": "Receiving dock is open 06:00 to 12:00. Appointments can be moved at no cost when asked the day before. We accept a move when it lowers the carrier's bid by at least $5, because insurance savings come back to us in the freight rate."
+}

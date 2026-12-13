@@ -1,0 +1,17 @@
+{
+  "name": "Job-Level Liability Insurance Demo",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "pip install -r requirements.txt && python data/generate_data.py && python model/train.py",
+  "forwardPorts": [7860],
+  "portsAttributes": {
+    "7860": { "label": "Gradio demo", "onAutoForward": "openBrowser" }
+  },
+  "secrets": {
+    "OPENAI_API_KEY": {
+      "description": "Your OpenAI API key, used by the three agents. Leave it empty to run the scripted offline version."
+    }
+  },
+  "customizations": {
+    "vscode": { "extensions": ["ms-python.python"] }
+  }
+}

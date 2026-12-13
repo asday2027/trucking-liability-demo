@@ -1,0 +1,10 @@
+{
+  "Compliant": {"driver_id": "B", "actual_departure": "05:10", "hos_violation": false,
+                "story": "Driver B left at 5:10 AM, as committed."},
+  "Minor deviation": {"driver_id": "B", "actual_departure": "04:20", "hos_violation": false,
+                      "story": "Driver B left early, at 4:20 AM, while some rain was still around."},
+  "Major violation": {"driver_id": "A", "actual_departure": "02:05", "hos_violation": false,
+                      "story": "The fleet ran the original 2 AM night run in the rain with Driver A anyway."},
+  "Unapproved driver": {"driver_id": "D", "actual_departure": "05:00", "hos_violation": false,
+                        "story": "An unapproved new hire drove the load."}
+}

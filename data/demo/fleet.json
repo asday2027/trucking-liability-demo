@@ -1,0 +1,6 @@
+{
+  "fleet": "Example Hauling Co.",
+  "trucks": 7,
+  "earliest_departure": "01:00",
+  "notes": "Trucks can leave the yard from 01:00. Driver B is free tonight. Driver C has only a few legal hours left. Driver D is a new hire not yet approved by the insurer. We only ask a shipper to move an appointment if it saves at least $10."
+}

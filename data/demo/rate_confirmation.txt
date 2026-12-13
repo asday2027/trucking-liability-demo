@@ -1,0 +1,10 @@
+RATE CONFIRMATION  #RC-48213
+Broker: Example Freight Brokerage LLC
+Carrier: Example Hauling Co. (7 trucks, DFW)
+Pickup: Dec 15, 2026 at 02:00 - Dallas, TX (shipper dock 4)
+Delivery: Houston, TX - receiver appointment 07:00
+Receiver note: appointments are flexible before noon
+Lane miles: 240
+Commodity: general freight (palletized), 42,000 lb
+Assigned driver: Driver A
+Line haul rate: $780 all-in

@@ -1,0 +1,88 @@
+{
+  "train_jobs": 225175,
+  "test_jobs": 74825,
+  "test_claim_rate": 0.009301703975943869,
+  "always_no_claim_accuracy": 0.9906982960240561,
+  "auc": 0.6460378831682514,
+  "flag_share": 0.1,
+  "confusion_matrix": {
+    "tn": 66812,
+    "fp": 7317,
+    "fn": 530,
+    "tp": 166
+  },
+  "accuracy_at_flag": 0.8951286334781156,
+  "sensitivity": 0.23850574712643677,
+  "precision": 0.02218361619671255,
+  "mean_predicted_corrected": 0.008234925468304344,
+  "mean_predicted_uncorrected": 0.4469814778822369,
+  "mean_actual": 0.009301703975943869,
+  "calibration_by_decile": [
+    {
+      "decile": 0,
+      "pred": 0.00289,
+      "pred_uncorrected": 0.24686,
+      "actual": 0.00468
+    },
+    {
+      "decile": 1,
+      "pred": 0.00419,
+      "pred_uncorrected": 0.32516,
+      "actual": 0.00454
+    },
+    {
+      "decile": 2,
+      "pred": 0.00486,
+      "pred_uncorrected": 0.35851,
+      "actual": 0.00575
+    },
+    {
+      "decile": 3,
+      "pred": 0.00543,
+      "pred_uncorrected": 0.38474,
+      "actual": 0.00601
+    },
+    {
+      "decile": 4,
+      "pred": 0.00615,
+      "pred_uncorrected": 0.41478,
+      "actual": 0.00695
+    },
+    {
+      "decile": 5,
+      "pred": 0.00707,
+      "pred_uncorrected": 0.44908,
+      "actual": 0.00802
+    },
+    {
+      "decile": 6,
+      "pred": 0.0081,
+      "pred_uncorrected": 0.48294,
+      "actual": 0.00909
+    },
+    {
+      "decile": 7,
+      "pred": 0.00949,
+      "pred_uncorrected": 0.52297,
+      "actual": 0.01136
+    },
+    {
+      "decile": 8,
+      "pred": 0.01203,
+      "pred_uncorrected": 0.58121,
+      "actual": 0.01443
+    },
+    {
+      "decile": 9,
+      "pred": 0.02213,
+      "pred_uncorrected": 0.70356,
+      "actual": 0.02218
+    }
+  ],
+  "class_weights": {
+    "no_claim": 0.5043655308969385,
+    "claim": 57.766803488968705
+  },
+  "load_factor": 1.7224840505884564,
+  "expense_per_job": 10.0
+}

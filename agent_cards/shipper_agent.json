@@ -1,0 +1,45 @@
+{
+  "name": "Shipper Appointment Agent",
+  "description": "Represents a receiver's dock: accepts or declines appointment changes that lower a carrier's insurance cost.",
+  "url": "https://shipper.example.com/a2a",
+  "provider": {
+    "organization": "Example Grocery Distribution"
+  },
+  "supportedInterfaces": [
+    {
+      "protocol": "A2A",
+      "url": "https://shipper.example.com/a2a"
+    }
+  ],
+  "skills": [
+    {
+      "id": "appointment_change",
+      "name": "Consider an appointment change",
+      "description": "Accept or decline a new receiving appointment inside the dock window."
+    }
+  ],
+  "version": "0.1.0",
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": true
+  },
+  "securitySchemes": {
+    "oauth2": {
+      "type": "oauth2",
+      "description": "Partner credentials issued at onboarding"
+    }
+  },
+  "security": [
+    {
+      "oauth2": []
+    }
+  ]
+}
